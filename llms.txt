@@ -1,0 +1,11 @@
+# Procesos estocásticos
+
+> El azar que evoluciona en el tiempo: paseos al azar, procesos de Poisson, renovación, cadenas de Markov en tiempo discreto y continuo, martingalas y movimiento browniano, con sus teoremas demostrados y simulaciones en cada capítulo.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-procesos-estocasticos/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-procesos-estocasticos/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-procesos-estocasticos/temario.md)
